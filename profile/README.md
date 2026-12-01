@@ -32,6 +32,7 @@ CodeRed is EC-Council's hands-on cybersecurity learning platform. This organizat
 
 ## ⭐ Featured Courses
 Course bundles and learning paths from CodeRed:
+- [AI-Powered Cyber Defense Toolkit](https://offers.coderedpro.com/ai-powered-cyber-defense-toolkit-offer/?utm_source=github&utm_medium=org_readme&utm_campaign=github_org) - Cyber Monday offer: $39 (was $199). 4 AI courses and 14 hours of hands-on training to detect threats, defend and automate incident response.
 - [Ultimate Cybersecurity Awareness Bundle](https://offers.coderedpro.com/the-ultimate-cybersecurity-awareness-bundle-super-special-sale/?utm_source=github&utm_medium=org_readme&utm_campaign=github_org) - 15 AI and cybersecurity courses, from AI in reconnaissance and threat modeling to LLM and RAG security, penetration testing, digital forensics and incident response.
 - [Ultimate Red Team Cyber Suite](https://offers.coderedpro.com/the-ultimate-red-team-cyber-suite/?utm_source=github&utm_medium=org_readme&utm_campaign=github_org) - 15 courses and 95+ hours of practical training across the stages of the red teaming process.
 - [The CISO Cyber Suite: Hands-On Executive Path](https://offers.coderedpro.com/the-ciso-cyber-suite-hands-on-executive-path/?utm_source=github&utm_medium=org_readme&utm_campaign=github_org) - 10 courses and 13 hands-on labs for security leaders: threat intelligence, AI in cybersecurity, DevSecOps, Zero Trust, incident response and compliance.
